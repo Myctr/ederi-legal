@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myctr.github.io/ederi-legal/sitemap.xml
